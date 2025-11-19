@@ -1,0 +1,13 @@
+target/
+.idea/
+.DS_Store
+.metals/
+.bloop
+.bsp
+project/metals.sbt
+.antlr/
+.bsp
+.vscode
+**metals.sbt
+.history
+**/sbt-test/**/build.properties
