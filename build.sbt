@@ -8,7 +8,6 @@ ThisBuild / scalaVersion := scala212
 lazy val `sbt-versionpb` = project
   .enablePlugins(SbtPlugin)
   .settings(
-    sbtVersion := "1.9.6",
     scriptedLaunchOpts := {
       scriptedLaunchOpts.value ++
       Seq("-Xmx1024M", "-Dplugin.version=" + version.value)
